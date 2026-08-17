@@ -12,19 +12,22 @@ Some problems also admit interesting generalisations, which are also collected, 
 For historical information on the topic, consult the [historical references](#additional-references).
 
 
-## Download
+## The problems
 
-Download in PDF format:
+The collected coffin problems can be seen in the following PDF document:
 <h3 align="center">
   <a href="https://coffinproblems.github.io/coffins/coffins.pdf" download>
-    Download
+    Coffin problems
   </a>
 </h3>
-<br>
+It contains first all the problem statements, then the solutions.
 
 
-Alternate download options are also available, for downloading separately the problem statements and the solutions.  
-Other formats are also provided:
+### Other formats
+
+Other formats are also available, as well as separate files for problems and solutions.
+
+The provided download formats are:
 - **minimal PDF**: PDF file without introduction, table of contents, and references;
 - **EPUB MathML**: reflowable ebook, with math content in MathML format;
 - **EPUB SVG**: reflowable ebook, with math content rendered as SVG;
@@ -51,6 +54,8 @@ The same are also available for the **generalisations of the problems**:
 | Problems               | [Download](https://coffinproblems.github.io/coffins/coffins_generalised_problems_no_solutions.pdf)  | [Download](https://coffinproblems.github.io/coffins/coffins_generalised_problems_no_solutions_minimal.pdf)  | [Download](https://coffinproblems.github.io/coffins/coffins_generalised_problems_no_solutions-mathml.epub)  | [Download](https://coffinproblems.github.io/coffins/coffins_generalised_problems_no_solutions-svg.epub)  |
 | Solutions              | [Download](https://coffinproblems.github.io/coffins/coffins_generalised_solutions.pdf)              | [Download](https://coffinproblems.github.io/coffins/coffins_generalised_solutions_minimal.pdf)              | [Download](https://coffinproblems.github.io/coffins/coffins_generalised_solutions-mathml.epub)              | [Download](https://coffinproblems.github.io/coffins/coffins_generalised_solutions-svg.epub)              |
 | Problems and solutions | [Download](https://coffinproblems.github.io/coffins/coffins_generalised_problems_and_solutions.pdf) | [Download](https://coffinproblems.github.io/coffins/coffins_generalised_problems_and_solutions_minimal.pdf) | [Download](https://coffinproblems.github.io/coffins/coffins_generalised_problems_and_solutions-mathml.epub) | [Download](https://coffinproblems.github.io/coffins/coffins_generalised_problems_and_solutions-svg.epub) |
+
+<br>
 
 
 ## Status
@@ -375,6 +380,22 @@ See [LICENSE](LICENSE).
 > [!NOTE]
 > The references are also available in `bib` format in the file [`references.bib`](/src/references/references.bib)
 
+
+- Tanya Khovanova: notes taken at the Soviet 1975 IMO training camp.
+    - original: [https://github.com/coffinproblems/resources/tree/main/src/documents/khovanova-notes/original_document](https://github.com/coffinproblems/resources/tree/main/src/documents/khovanova-notes/original_document)
+    - transcription: [https://coffinproblems.github.io/resources/khovanova-notes.pdf](https://coffinproblems.github.io/resources/khovanova-notes.pdf)
+    - translation: [https://coffinproblems.github.io/resources/khovanova-notes-en.pdf](https://coffinproblems.github.io/resources/khovanova-notes-en.pdf)
+
+- Tanya Khovanova: notes taken at the Soviet 1975 IMO training camp.
+    - original: [https://github.com/coffinproblems/resources/tree/main/src/documents/khovanova-notebook-1/original_document](https://github.com/coffinproblems/resources/tree/main/src/documents/khovanova-notebook-1/original_document)
+    - transcription: [https://coffinproblems.github.io/resources/khovanova-notebook-1.pdf](https://coffinproblems.github.io/resources/khovanova-notebook-1.pdf)
+    - translation: [https://coffinproblems.github.io/resources/khovanova-notebook-1-en.pdf](https://coffinproblems.github.io/resources/khovanova-notebook-1-en.pdf)
+
+- Tanya Khovanova: _Problems from N1 – N44_, 1975. (Taken at the 1975 Soviet training camp for IMO).
+    - original: [https://github.com/coffinproblems/resources/tree/main/src/documents/khovanova-notebook-2/original_document](https://github.com/coffinproblems/resources/tree/main/src/documents/khovanova-notebook-2/original_document)
+    - transcription: [https://coffinproblems.github.io/resources/khovanova-notebook-2.pdf](https://coffinproblems.github.io/resources/khovanova-notebook-2.pdf)
+    - translation: [https://coffinproblems.github.io/resources/khovanova-notebook-2-en.pdf](https://coffinproblems.github.io/resources/khovanova-notebook-2-en.pdf)
+
 - Tanya Khovanova, Alexey Radul: _Jewish Problems_, 2011. (Preprint of _Killer Problems_).
     - doi: [10.48550/arXiv.1110.1556](https://doi.org/10.48550/arXiv.1110.1556)
     - URL: [https://arxiv.org/abs/1110.1556](https://arxiv.org/abs/1110.1556)
@@ -432,8 +453,8 @@ See [LICENSE](LICENSE).
       and [https://www.lirmm.fr/~ashen/senderov/freiman-rus-tex.pdf](https://www.lirmm.fr/~ashen/senderov/freiman-rus-tex.pdf)
       (archived [here](https://web.archive.org/web/20220121234713/https://www.lirmm.fr/~ashen/senderov/freiman-rus-tex.pdf))
 
-- Melvyn Bernard Nathanson: _Appendix B_, 1979,
-  to _It seems I am a Jew_ by Grigory Abelevich Freiman, 1980, pages 95–96.
+- Melvyn Bernard Nathanson: _"Jewish problems" in Mathematics_, 1979,
+  Appendix B to _It seems I am a Jew_ by Grigory Abelevich Freiman, pages 95–96.
 
 - Moscow Helsinki Group: _Discrimination against Jews in University Admissions_, 1979.
     - URL: [https://www.lirmm.fr/~ashen/senderov/mhg-112+pril.pdf](https://www.lirmm.fr/~ashen/senderov/mhg-112+pril.pdf)
