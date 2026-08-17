@@ -453,8 +453,8 @@ See [LICENSE](LICENSE).
       and [https://www.lirmm.fr/~ashen/senderov/freiman-rus-tex.pdf](https://www.lirmm.fr/~ashen/senderov/freiman-rus-tex.pdf)
       (archived [here](https://web.archive.org/web/20220121234713/https://www.lirmm.fr/~ashen/senderov/freiman-rus-tex.pdf))
 
-- Melvyn Bernard Nathanson: _Appendix B_, 1979,
-  to _It seems I am a Jew_ by Grigory Abelevich Freiman, 1980, pages 95–96.
+- Melvyn Bernard Nathanson: _"Jewish problems" in Mathematics_, 1979,
+  Appendix B to _It seems I am a Jew_ by Grigory Abelevich Freiman, pages 95–96.
 
 - Moscow Helsinki Group: _Discrimination against Jews in University Admissions_, 1979.
     - URL: [https://www.lirmm.fr/~ashen/senderov/mhg-112+pril.pdf](https://www.lirmm.fr/~ashen/senderov/mhg-112+pril.pdf)
