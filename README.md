@@ -60,7 +60,7 @@ The same are also available for the **generalisations of the problems**:
 
 ## Status
 
-The current number of documented problems is: 123.
+The current number of documented problems is: 124.
 
 Currently, not all solutions have been written.
 
@@ -71,9 +71,9 @@ The problems have been categorised by topic, as follows:
 - **Inequations** (6 problems): problems that ask to solve an inequality over the real numbers;
 - **Algebra and Number Theory** (16 problems): problems in Algebra or in Number Theory;
 - **Analysis** (10 problems): problems in Analysis and Calculus;
-- **Plane Geometry** (30 problems): problems in planar Euclidean Geometry;
-- **Solid Geometry** (22 problems): problems in 3D Geometry;
-- **Geometric constructions** (13 problems): problems that ask to perform constructions via only straightedge and compass;
+- **Plane Geometry** (28 problems): problems in planar Euclidean Geometry;
+- **Solid Geometry** (23 problems): problems in 3D Geometry;
+- **Geometric constructions** (15 problems): problems that ask to perform constructions via only straightedge and compass;
 - **Other problems** (2 problems): problems that do not fit in any specific category.
 
 
