@@ -424,10 +424,8 @@ See [LICENSE](LICENSE).
     - doi: [10.1142/9789812701169_0008](https://doi.org/10.1142/9789812701169_0008)
     - URL: [http://www.3038.org/press/shen.pdf](http://www.3038.org/press/shen.pdf)
       (archived [here](https://web.archive.org/web/20260107193055/http://www.3038.org/press/shen.pdf))
-    - Russian version: [https://www.lirmm.fr/~ashen/alexander-shen.narod.ru/vershik.pdf](https://www.lirmm.fr/~ashen/alexander-shen.narod.ru/vershik.pdf)
-      (archived [here](https://web.archive.org/web/20240918040436/https://www.lirmm.fr/~ashen/alexander-shen.narod.ru/vershik.pdf))
-      and at [https://alexander-shen.narod.ru/vershik.pdf](https://alexander-shen.narod.ru/vershik.pdf)
-      (archived [here](https://web.archive.org/web/20250912070826/https://alexander-shen.narod.ru/vershik.pdf))
+    - updated version, in Russian: [https://www.lirmm.fr/~ashen/senderov/vershik-utf.pdf](https://www.lirmm.fr/~ashen/senderov/vershik-utf.pdf)
+      (archived [here](https://web.archive.org/web/20260222142815/https://www.lirmm.fr/~ashen/senderov/vershik-utf.pdf))
 
 - Ilan Vardi: _Mekh-Mat entrance examinations problems_, 2000.
   (The final version of the document is contained in _You failed your math test, Comrade Einstein_ by Mikhail Arkadyevich Shifman, at pages 22–95).
@@ -710,9 +708,8 @@ These are additional resources for a more complete historical overview.
   Also contained in _Nobel Lectures in Physics (2006–2010)_ by Lars Brink (editor), 2014 (World Scientific), at pages 297–309.
     - URL: [https://www.nobelprize.org/prizes/physics/2010/geim/biographical/](https://www.nobelprize.org/prizes/physics/2010/geim/biographical/)
       (archived [here](https://web.archive.org/web/20260215111152/https://www.nobelprize.org/prizes/physics/2010/geim/biographical/))
-    - Book: [https://archive.org/details/nobel-lectures-in-physics-1942-1962-by-nobel-foundation%2D%7A%2D%6C%69%62%2E%6F%72%67/](https://archive.org/details/nobel-lectures-in-physics-1942-1962-by-nobel-foundation%2D%7A%2D%6C%69%62%2E%6F%72%67/Nobel%20Lectures%20in%20Physics%20%282006%20-%202010%29%20by%20Lars%20Brink%2C%20Lars%20Brink%20%28%7A%2D%6C%69%62%2E%6F%72%67%29/)
-      (direct link: [https://archive.org/download/nobel-lectures-in-physics-1942-1962-by-nobel-foundation%2D%7A%2D%6C%69%62%2E%6F%72%67/Nobel%20Lectures%20in%20Physics%20%282006%20-%202010%29%20by%20Lars%20Brink%2C%20Lars%20Brink%20%28%7A%2D%6C%69%62%2E%6F%72%67%29.pdf](https://archive.org/download/nobel-lectures-in-physics-1942-1962-by-nobel-foundation%2D%7A%2D%6C%69%62%2E%6F%72%67/Nobel%20Lectures%20in%20Physics%20%282006%20-%202010%29%20by%20Lars%20Brink%2C%20Lars%20Brink%20%28%7A%2D%6C%69%62%2E%6F%72%67%29.pdf))
-    - Book doi: [10.1142/9210](https://doi.org/10.1142/9210)
+    - Book excerpt: [https://books.google.com/books?id=yRS3CgAAQBAJ&pg=PA301](https://books.google.com/books?id=yRS3CgAAQBAJ&pg=PA301)
+    - Book doi: [10.1142/9210](https://doi.org/10.1142/9210) (chapter doi: [10.1142/9789814612692_0005](https://doi.org/10.1142/9789814612692_0005))
     - Book ISBN: 978-981-4612-67-8 and 978-981-4612-68-5
 
 - Natalia Demina, Andre Geim: _«I — European citizen»_, 2016.
