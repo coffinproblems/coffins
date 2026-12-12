@@ -1,0 +1,19 @@
+Let the polynomial $p\paren{x, y, z} = \paren{x - y}^2 + \paren{y - z}^2 + \paren{z - x}^2$,
+and recall the polynomial identity:
+\begin{equation*}
+  x^3 + y^3 + z^3 - 3 x y z = \paren{x + y + z} \cdot \frac{1}{2} \mspace{2mu} p\paren{x, y, z}
+\end{equation*}
+Note that the polynomial $p$ evaluated at real values is always non-negative, since it is a sum of squares.
+Let $a = 3$ and $b = \sqrt[3]{3}$, and observe that $\abs{b} < \abs{a}$.
+Substituting $x = \sqrt[3]{a + b}$, $y = \sqrt[3]{a - b}$, $z = - 2 \sqrt[3]{a}$ in the above identity gives:
+\begin{align*}
+  &\frac{1}{2} \mspace{2mu} \paren{\mspace{-2mu} \sqrt[3]{a + b} \mspace{2mu} + \sqrt[3]{a - b} - 2 \sqrt[3]{a} \mspace{2mu}}
+   \mspace{-2mu} \cdot \mspace{-1.2mu} p\paren*[\big]{\mspace{-2mu} \sqrt[3]{a + b} \mspace{1mu},
+                                                     \mspace{1mu} \sqrt[3]{a - b},
+                                                     \mspace{1mu} - 2 \sqrt[3]{a} \mspace{2mu}} = \\
+  &\mspace{96mu} = \paren{a + b} + \paren{a - b} - 8 a + 6 \mspace{-1.5mu} \sqrt[3]{a \paren{a + b} \paren{a - b}} = \\
+  &\mspace{96mu} = 6 \sqrt[3]{a \paren{a^2 - b^2}} - 6 a < \\
+  &\mspace{96mu} < 6 \sqrt[3]{a \cdot a^2} - 6 a
+   = 0
+\end{align*}
+Since $p$ is positive, it follows that $\sqrt[3]{a + b} \mspace{2mu} + \sqrt[3]{a - b} - 2 \sqrt[3]{a} \mspace{2mu} < 0$.
