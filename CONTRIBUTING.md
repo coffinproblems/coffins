@@ -185,7 +185,7 @@ The `src` directory is where the LaTeX source code is contained:
 - the `problems` directory contains the problems and solutions
     - each of the first level subdirectories represents one of the categories in which the problems have been divided;
         - inside, there is a file `sec.tex` which contains the name of the category the command that creates the corresponding section
-        - there is also a file named `description.tex` which contains a brief description of the category of problems; currently, this is not incuded in the document
+        - there is also a file named `description.tex` which contains a brief description of the category of problems; currently, this is not included in the document
         - the problems are stored in directories named `problem_1`, `problem_2`, etc.;
             - inside, the `reference.tex` file cites the sources in which that problem was documented
             - the directory `original` is for the original problem, and `generalised`, if present, is for the generalisation;
