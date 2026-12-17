@@ -231,7 +231,7 @@ To specify options in ebook generation,
 add `"" "" '\\def\\OPTION{} \\def\\OPTION{}'`
 at the end of the `tex4ebook` command, like this:
 ```shell
-tex4ebook --build-dir ../build_ebook_svg --output-dir ../output -f epub -e main.tex svg "" "" '\\def\\OPTION{} \\def\\OPTION{}'
+tex4ebook --build-dir ../build_ebook_svg --output-dir ../output -f epub main.tex svg "" "" '\\def\\OPTION{} \\def\\OPTION{}'
 ```
 > [!WARNING]
 > Make sure to enclose the string of options in single quotes,
