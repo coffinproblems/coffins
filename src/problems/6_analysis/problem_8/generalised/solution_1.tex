@@ -1,0 +1,11 @@
+\begin{align*}
+  0 \mspace{2mu}
+  &\leq \sum\limits_{1 \leq i < j \leq n} {\mspace{-6mu} \paren{a_{j} - a_{i}}^2}
+   = \paren{n - 1} \sum\limits_{k = 1}^{n} {a_{k}^{2}} \mspace{2mu} - \mspace{2mu} 2 \sum\limits_{k = 1}^{n}\sum\limits_{i = 1}^{k - 1} {a_{i} a_{k}} = \\
+  &= \paren{n - 1} \sum\limits_{k = 1}^{n} {a_{k}^{2}} \mspace{2mu} - \paren{\paren{\sum\limits_{k = 1}^{n} {a_{k}}}^{2} - \sum\limits_{k = 1}^{n} {a_{k}^{2}}} = \\
+  &= n \sum\limits_{k = 1}^{n} {a_{k}^{2}} \mspace{2mu} - \paren{\sum\limits_{k = 1}^{n} {a_{k}}}^{2} = \\
+  &= n \sum\limits_{k = 1}^{n} {a_{k}^{2}} \, - 1
+\end{align*}
+Thus, $\sum\limits_{k = 1}^{n} {a_{k}^{2}} \geq \mfrac{1}{n}$,
+with equality if and only if $\sum\limits_{i < j} {\paren{a_{j} - a_{i}}^2} = 0$,
+that is, $a_{1} = \cdots = a_{n} = \mfrac{1}{n}$.

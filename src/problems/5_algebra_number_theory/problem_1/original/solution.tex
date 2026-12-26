@@ -1,1 +1,41 @@
-To do
+Let $\alpha = \sqrt{2 \mspace{1mu}}$.
+The following is an inductive definition of two sequences
+$\paren{p_{n}}_{n \in \mathbb{Z}^{+}}$ in $\mathbb{Z}$,
+and $\paren{q_{n}}_{n \in \mathbb{Z}^{+}}$ in $\mathbb{Z}^{+}$
+such that for each $n \in \mathbb{Z}^{+}$,
+$\abs{q_{n} \alpha - p_{n}} < \mfrac{1}{2^{n}}$.
+From the existence of such a sequence, the density claim follows trivially.
+
+Let $p_{1}$ be the closest integer to $\alpha$
+(note that $\alpha$ can't be halfway between two integers, since in that case it would be rational),
+and let $q_{1} = 1$.
+This satisfies $\abs{q_{1} \alpha - p_{1}} < \mfrac{1}{2}$.
+
+Inductively, for $n \in \mathbb{Z}^{+}$,
+assume that $\abs{q_{n} \alpha - p_{n}} < \mfrac{1}{2^{n}}$ (inductive hypothesis).
+Let $s_{n} = q_{n} \alpha - p_{n}$,
+and observe that $s_{n} \neq 0$, since $\alpha$ is irrational.
+Therefore, there exists (unique) $d_{n} \in \mathbb{N}$
+such that $\paren{d_{n} - 1} \abs{s_{n}} < 1 < d_{n} \abs{s_{n}}$
+(the strict inequalities are because $s_{n}$ is irrational).
+Observe that $d_{n} > 2$, since, in fact, $d_{n} = \ceil{\frac{1}{\abs{s_{n}}}} > 2^{n}$,
+by inductive hypothesis.
+
+One among $d_{n} \abs{s_{n}} - 1$ and $1 - \paren{d_{n} - 1} \abs{s_{n}}$ is less than $\mfrac{1}{2} \abs{s_{n}}$,
+since their sum is $\abs{s_{n}}$
+(and they can't be exactly $\mfrac{1}{2} \abs{s_{n}}$, since otherwise $\alpha$ would be rational),
+so let $k_{n} \in \set{d_{n} - 1, d_{n}}$
+such that $\abs*[\big]{k_{n} \abs{s_{n}} - 1} < \mfrac{1}{2} \abs{s_{n}}$.
+Observe that $k_{n} > 1$, since $d_{n} > 2$.
+
+Then, $p_{n + 1} = k_{n} p_{n} - \sign\paren{s_{n}}$
+and $q_{n + 1} = k_{n} q_{n}$
+satisfy:
+\begin{equation*}
+  \abs{q_{n + 1} \alpha - p_{n + 1}}
+  = \abs*[\big]{k_{n} \paren{q_{n} \alpha - p_{n}} - \sign\paren{s_{n}}}
+  = \abs*[\big]{k_{n} s_{n} - \sign\paren{s_{n}}}
+  = \abs*[\big]{k_{n} \abs{s_{n}} - 1}
+  < \mfrac{1}{2} \abs{s_{n}}
+  < \mfrac{1}{2^{n + 1}}
+\end{equation*}
