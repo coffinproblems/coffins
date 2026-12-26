@@ -296,7 +296,7 @@ All the required parameters are kept up-to-date [here](https://coffinproblems.gi
 ### PDF standards compliance
 
 The PDF files are conformant with
-the [PDF/A-4f](https://pdfa.org/resource/iso-19005-4-pdf-a-4/) standard,
+the [PDF/A-4](https://pdfa.org/resource/iso-19005-4-pdf-a-4/) standard,
 and the accessibility standards
 [PDF/UA-2](https://pdfa.org/iso-14289-2-pdfua-2/)
 and [WTPDF-1.0 (Well-Tagged PDF)](https://pdfa.org/wtpdf);
@@ -306,14 +306,17 @@ When building the project from source, by default the standard is set to
 [PDF/A-2u](https://pdfa.org/resource/iso-19005-2-pdf-a-2/),
 with PDF version [PDF 1.7](https://pdfa.org/resource/iso-32000-1/).
 
-For building PDFs satisfying the other standards (`PDF/A-4f`, `PDF/UA-2`, `WTPDF-1.0`, `PDF 2.0`)
+For building PDFs satisfying the other standards (`PDF/A-4`, `PDF/UA-2`, `WTPDF-1.0`, `PDF 2.0`)
 use the compilation option `TAGPDF` (together with any other desired compilation options):
 ```shell
 latexmk -g -usepretex='\def\TAGPDF{}' main.tex
 ```
 > [!NOTE]
-> A TeX distribution version from 2025 or later is required for this.
-> Additionally, compilation needs to be performed with LuaLaTeX (not with PDFLaTeX).
+> A TeX distribution version from November 2026 or later is required for this.
+> Additionally, compilation needs to be performed with LuaLaTeX (not with PDFLaTeX).  
+> With TeX distribution versions from 2025 and later,
+> the `PDF/A-4` standard needs to be replaced with `PDF/A-4f` due to a bug in LaTeX:
+> change the line `pdfstandard = A-4` to `pdfstandard = A-4f` in the file [`pdfinfo.tex`](https://github.com/coffinproblems/coffins/blob/main/src/pdfinfo.tex).
 
 It is also possible to build PDF files satisfying
 the [PDF/A-3a](https://pdfa.org/resource/iso-19005-3-pdf-a-3/) standard
