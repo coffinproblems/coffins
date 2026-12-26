@@ -96,7 +96,7 @@ jobs:
           - target: '_UA'
             flags: ''
             pre_tex: '\def\ALL{} \def\MOREREFS{} \def\FORUMREFS{} \def\TAGPDF{}'
-            flavours: '4f ua2 wt1r wt1a'
+            flavours: '4 ua2 wt1r wt1a'
             publish: false
 
           - target: '_A'
@@ -116,39 +116,39 @@ jobs:
           - target: '_problems_and_solutions'
             flags: ''
             pre_tex: '\def\TAGPDF{}'
-            flavours: '4f ua2 wt1r wt1a'
+            flavours: '4 ua2 wt1r wt1a'
             publish: true
 
           - target: '_problems_and_solutions_minimal'
             flags: ''
             pre_tex: '\def\TAGPDF{} \def\MINIMAL{}'
-            flavours: '4f ua2 wt1r wt1a'
+            flavours: '4 ua2 wt1r wt1a'
             publish: true
 
           # Problems only
           - target: '_problems_no_solutions'
             flags: ''
             pre_tex: '\def\TAGPDF{} \def\NOSOLUTIONS{}'
-            flavours: '4f ua2 wt1r wt1a'
+            flavours: '4 ua2 wt1r wt1a'
             publish: true
 
           - target: '_problems_no_solutions_minimal'
             flags: ''
             pre_tex: '\def\TAGPDF{} \def\NOSOLUTIONS{} \def\MINIMAL{}'
-            flavours: '4f ua2 wt1r wt1a'
+            flavours: '4 ua2 wt1r wt1a'
             publish: true
 
           # Solutions
           - target: '_solutions'
             flags: ''
             pre_tex: '\def\TAGPDF{} \def\ONLYSOLUTIONS{} \def\NOSOURCES{}'
-            flavours: '4f ua2 wt1r wt1a'
+            flavours: '4 ua2 wt1r wt1a'
             publish: true
 
           - target: '_solutions_minimal'
             flags: ''
             pre_tex: '\def\TAGPDF{} \def\ONLYSOLUTIONS{} \def\MINIMAL{}'
-            flavours: '4f ua2 wt1r wt1a'
+            flavours: '4 ua2 wt1r wt1a'
             publish: true
 
 
@@ -156,39 +156,39 @@ jobs:
           - target: '_generalised_problems_and_solutions'
             flags: ''
             pre_tex: '\def\TAGPDF{} \def\GENERALISED{}'
-            flavours: '4f ua2 wt1r wt1a'
+            flavours: '4 ua2 wt1r wt1a'
             publish: true
 
           - target: '_generalised_problems_and_solutions_minimal'
             flags: ''
             pre_tex: '\def\TAGPDF{} \def\GENERALISED{} \def\MINIMAL{}'
-            flavours: '4f ua2 wt1r wt1a'
+            flavours: '4 ua2 wt1r wt1a'
             publish: true
 
           # Generalised problems only
           - target: '_generalised_problems_no_solutions'
             flags: ''
             pre_tex: '\def\TAGPDF{} \def\GENERALISED{} \def\NOSOLUTIONS{}'
-            flavours: '4f ua2 wt1r wt1a'
+            flavours: '4 ua2 wt1r wt1a'
             publish: true
 
           - target: '_generalised_problems_no_solutions_minimal'
             flags: ''
             pre_tex: '\def\TAGPDF{} \def\GENERALISED{} \def\NOSOLUTIONS{} \def\MINIMAL{}'
-            flavours: '4f ua2 wt1r wt1a'
+            flavours: '4 ua2 wt1r wt1a'
             publish: true
 
           # Solutions to the generalised problems
           - target: '_generalised_solutions'
             flags: ''
             pre_tex: '\def\TAGPDF{} \def\GENERALISED{} \def\ONLYSOLUTIONS{} \def\NOSOURCES{}'
-            flavours: '4f ua2 wt1r wt1a'
+            flavours: '4 ua2 wt1r wt1a'
             publish: true
 
           - target: '_generalised_solutions_minimal'
             flags: ''
             pre_tex: '\def\TAGPDF{} \def\GENERALISED{} \def\ONLYSOLUTIONS{} \def\MINIMAL{}'
-            flavours: '4f ua2 wt1r wt1a'
+            flavours: '4 ua2 wt1r wt1a'
             publish: true
 
 

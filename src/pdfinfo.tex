@@ -4,7 +4,7 @@
 \newif\ifpdfastrong  % PDF/A-3a and PDF/UA-1, PDF version 1.7
 \pdfastrongfalse
 
-\newif\iftagpdf      % PDF/A-4f and PDF/UA-2, PDF version 2.0
+\newif\iftagpdf      % PDF/A-4 and PDF/UA-2, PDF version 2.0
 \tagpdffalse
 
 
@@ -19,14 +19,14 @@
 \fi
 
 
-% PDF/A-4f and PDF/UA-2
+% PDF/A-4 and PDF/UA-2
 \iftagpdf
   \UseName{sys_gset_rand_seed:n}{0}
   \DocumentMetadata{
     lang        = en,
     tagging     = on,
     pdfversion  = 2.0,
-    pdfstandard = A-4f,
+    pdfstandard = A-4,
     pdfstandard = UA-2,
     %uncompress,
   }
