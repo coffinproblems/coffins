@@ -1,0 +1,16 @@
+If $\alpha$ is rational, then, letting $a \in \mathbb{Z}$ and $b \in \mathbb{Z}^{+}$ such that $\alpha = \mfrac{a}{b}$,
+$\setbuild{n \alpha + m}{n, m \in \mathbb{Z}} = \mfrac{1}{b} \mathbb{Z}$,
+which is not dense in $\mathbb{R}$.
+
+If $\alpha$ is irrational,
+to prove the claimed density it sufficies to prove that for any $\varepsilon > 0$
+there exists $n \in \mathbb{Z}^{+}$ such that the fractional part of $n \alpha$ is less than $\varepsilon$.
+Given $\varepsilon > 0$, let $N > \mfrac{1}{\varepsilon}$ be an integer.
+Consider the partition of the interval $\cointerval{0}{1}$
+in the $N$ intervals $\cointerval{\mfrac{k - 1}{N}}{\mfrac{k}{N}}$ for $k \in \set{1, \dotsc, N}$,
+each of length $\mfrac{1}{N}$.
+By the pigeonhole principle, there exist two distinct positive integers $n$ and $m$
+such that the fractional parts of $n \alpha$ and $m \alpha$
+are both in the same interval $\cointerval{\mfrac{k - 1}{N}}{\mfrac{k}{N}}$ for a $k \in \set{1, \dotsc, N}$.
+Hence, the fractional part of $\paren{n - m} \alpha$ or of $\paren{m - n} \alpha$ is less than $\mfrac{1}{N}$,
+which is less than $\varepsilon$.
