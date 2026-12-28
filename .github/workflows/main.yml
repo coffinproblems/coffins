@@ -37,7 +37,7 @@ jobs:
     steps:
       - name: Fetch latest TeXLive Docker image digest
         id: get_digest
-        run: echo "texlive_digest=$(docker manifest inspect texlive/texlive:latest | jq -r '.manifests[] | select(.platform.architecture=="amd64") | .digest')" >> $GITHUB_OUTPUT
+        run: echo "texlive_digest=$(docker buildx imagetools inspect texlive/texlive:latest --format '{{.Manifest.Digest}}')" >> "$GITHUB_OUTPUT"
 
       - name: Checkout repository
         uses: actions/checkout@v6
@@ -77,7 +77,7 @@ jobs:
 
 
   process_targets:
-    name: Process
+    name: Process ${{ matrix.description }}
     needs: build_environment
 
     strategy:
@@ -87,25 +87,29 @@ jobs:
         include:
 
           # Files for testing only
-          - target: '_u'
+          - description: 'test file: all problems, all references, PDF/A-2u'
+            target: '_u'
             flags: ''
             pre_tex: '\def\ALL{} \def\MOREREFS{} \def\FORUMREFS{}'
             flavours: '2u'
             publish: false
 
-          - target: '_UA'
+          - description: 'test file: all problems, all references, PDF/A-4, UA-2'
+            target: '_UA'
             flags: ''
             pre_tex: '\def\ALL{} \def\MOREREFS{} \def\FORUMREFS{} \def\TAGPDF{}'
             flavours: '4 ua2 wt1r wt1a'
             publish: false
 
-          - target: '_A'
+          - description: 'test file: all problems, all references, PDF/A-3a, UA-1'
+            target: '_A'
             flags: ''
             pre_tex: '\def\ALL{} \def\MOREREFS{} \def\FORUMREFS{} \def\PDFAA{}'
             flavours: '3a ua1'
             publish: false
 
-          - target: '_p'
+          - description: 'test file: all problems, all references, PDF/A-2u, pdfLaTeX'
+            target: '_p'
             flags: '-pdflatex'
             pre_tex: '\def\ALL{} \def\MOREREFS{} \def\FORUMREFS{}'
             flavours: '2u'
@@ -113,39 +117,45 @@ jobs:
 
 
           # Problems and solutions
-          - target: '_problems_and_solutions'
+          - description: 'Original problems and solutions'
+            target: '_problems_and_solutions'
             flags: ''
             pre_tex: '\def\TAGPDF{}'
             flavours: '4 ua2 wt1r wt1a'
             publish: true
 
-          - target: '_problems_and_solutions_minimal'
+          - description: 'Original problems and solutions, minimal'
+            target: '_problems_and_solutions_minimal'
             flags: ''
             pre_tex: '\def\TAGPDF{} \def\MINIMAL{}'
             flavours: '4 ua2 wt1r wt1a'
             publish: true
 
           # Problems only
-          - target: '_problems_no_solutions'
+          - description: 'Original problems without solutions'
+            target: '_problems_no_solutions'
             flags: ''
             pre_tex: '\def\TAGPDF{} \def\NOSOLUTIONS{}'
             flavours: '4 ua2 wt1r wt1a'
             publish: true
 
-          - target: '_problems_no_solutions_minimal'
+          - description: 'Original problems without solutions, minimal'
+            target: '_problems_no_solutions_minimal'
             flags: ''
             pre_tex: '\def\TAGPDF{} \def\NOSOLUTIONS{} \def\MINIMAL{}'
             flavours: '4 ua2 wt1r wt1a'
             publish: true
 
           # Solutions
-          - target: '_solutions'
+          - description: 'Original solutions'
+            target: '_solutions'
             flags: ''
             pre_tex: '\def\TAGPDF{} \def\ONLYSOLUTIONS{} \def\NOSOURCES{}'
             flavours: '4 ua2 wt1r wt1a'
             publish: true
 
-          - target: '_solutions_minimal'
+          - description: 'Original solutions, minimal'
+            target: '_solutions_minimal'
             flags: ''
             pre_tex: '\def\TAGPDF{} \def\ONLYSOLUTIONS{} \def\MINIMAL{}'
             flavours: '4 ua2 wt1r wt1a'
@@ -153,39 +163,45 @@ jobs:
 
 
           # Generalised problems and solutions
-          - target: '_generalised_problems_and_solutions'
+          - description: 'Generalised problems and solutions'
+            target: '_generalised_problems_and_solutions'
             flags: ''
             pre_tex: '\def\TAGPDF{} \def\GENERALISED{}'
             flavours: '4 ua2 wt1r wt1a'
             publish: true
 
-          - target: '_generalised_problems_and_solutions_minimal'
+          - description: 'Generalised problems and solutions, minimal'
+            target: '_generalised_problems_and_solutions_minimal'
             flags: ''
             pre_tex: '\def\TAGPDF{} \def\GENERALISED{} \def\MINIMAL{}'
             flavours: '4 ua2 wt1r wt1a'
             publish: true
 
           # Generalised problems only
-          - target: '_generalised_problems_no_solutions'
+          - description: 'Generalised problems without solutions'
+            target: '_generalised_problems_no_solutions'
             flags: ''
             pre_tex: '\def\TAGPDF{} \def\GENERALISED{} \def\NOSOLUTIONS{}'
             flavours: '4 ua2 wt1r wt1a'
             publish: true
 
-          - target: '_generalised_problems_no_solutions_minimal'
+          - description: 'Generalised problems without solutions, minimal'
+            target: '_generalised_problems_no_solutions_minimal'
             flags: ''
             pre_tex: '\def\TAGPDF{} \def\GENERALISED{} \def\NOSOLUTIONS{} \def\MINIMAL{}'
             flavours: '4 ua2 wt1r wt1a'
             publish: true
 
           # Solutions to the generalised problems
-          - target: '_generalised_solutions'
+          - description: 'Generalised solutions'
+            target: '_generalised_solutions'
             flags: ''
             pre_tex: '\def\TAGPDF{} \def\GENERALISED{} \def\ONLYSOLUTIONS{} \def\NOSOURCES{}'
             flavours: '4 ua2 wt1r wt1a'
             publish: true
 
-          - target: '_generalised_solutions_minimal'
+          - description: 'Generalised solutions, minimal'
+            target: '_generalised_solutions_minimal'
             flags: ''
             pre_tex: '\def\TAGPDF{} \def\GENERALISED{} \def\ONLYSOLUTIONS{} \def\MINIMAL{}'
             flavours: '4 ua2 wt1r wt1a'
