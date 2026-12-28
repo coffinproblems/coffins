@@ -1,0 +1,46 @@
+If $\alpha$ is rational, then, letting $a \in \mathbb{Z}$ and $b \in \mathbb{Z}^{+}$ such that $\alpha = \mfrac{a}{b}$,
+$\setbuild{n \alpha + m}{n, m \in \mathbb{Z}} = \mfrac{1}{b} \mathbb{Z}$,
+which is not dense in $\mathbb{R}$.
+
+If $\alpha$ is irrational,
+let $p_{1}$ be the closest integer to $\alpha$
+(note that $\alpha$ can't be halfway between two integers, since in that case it would be rational),
+and let $q_{1} = 1$.
+
+Inductively, define:
+$s_{n} = \abs{p_{n} - q_{n} \alpha}$.
+Observe that $s_{n} \neq 0$, since $\alpha$ is irrational.
+Therefore, there exists $d_{n} \in \mathbb{N}$ such that $\paren{d_{n} - 1} s_{n} < 1 < d_{n} s_{n}$
+($d_{n} = \ceil{\frac{1}{s_{n}}}$).
+One among $d_{n} s_{n} - 1$ and $1 - \paren{d_{n} - 1} s_{n}$ is less than $\mfrac{1}{2} s_{n}$
+(they can't be exactly $\mfrac{1}{2} s_{n}$, since $\alpha$ is irrational).
+\begin{itemize}
+  \item If $0 < p_{n} - q_{n} \alpha = s_{n}$:
+    \begin{itemize}
+      \item if $d_{n} s_{n} - 1 < \mfrac{1}{2} s_{n}$,
+      then $0 < d_{n} p_{n} - d_{n} q_{n} \alpha - 1 < \mfrac{1}{2} s_{n}$;
+        let $p_{n + 1} = d_{n} p_{n} - 1$
+        and $q_{n + 1} = d_{n} q_{n}$.
+      \item if $1 - \paren{d_{n} - 1} s_{n} < \mfrac{1}{2} s_{n}$,
+      then $0 < \paren{d_{n} - 1} q_{n} \alpha - \paren{d_{n} - 1} p_{n} + 1 < \mfrac{1}{2} s_{n}$;
+        let $p_{n + 1} = \paren{d_{n} - 1} p_{n} - 1$
+        and $q_{n + 1} = \paren{d_{n} - 1} q_{n}$.
+    \end{itemize}
+
+  \item If $0 < q_{n} \alpha - p_{n} = s_{n}$:
+    \begin{itemize}
+      \item if $d_{n} s_{n} - 1 < \mfrac{1}{2} s_{n}$,
+      then $0 < d_{n} q_{n} \alpha - d_{n} p_{n} - 1 < \mfrac{1}{2} s_{n}$;
+        let $p_{n + 1} = d_{n} p_{n} + 1$
+        and $q_{n + 1} = d_{n} q_{n}$.
+      \item if $1 - \paren{d_{n} - 1} s_{n} < \mfrac{1}{2} s_{n}$,
+      then $0 < \paren{d_{n} - 1} p_{n} - \paren{d_{n} - 1} q_{n} \alpha + 1 < \mfrac{1}{2} s_{n}$;
+        let $p_{n + 1} = \paren{d_{n} - 1} p_{n} + 1$
+        and $q_{n + 1} = \paren{d_{n} - 1} q_{n}$.
+    \end{itemize}
+\end{itemize}
+This way, $s_{n + 1} < \mfrac{1}{2} s_{n}$,
+and so, $\abs{p_{n} - q_{n} \alpha} < \mfrac{1}{2^{n}}$, since $s_{1} < \mfrac{1}{2}$.
+
+(Observe that this writes $\alpha$ as infinite fraction
+$\alpha = b \pm \cfrac{1 \pm \cfrac{1 \pm \cfrac{\ddots}{a_{3}}}{a_{2}}}{a_{1}}$).
